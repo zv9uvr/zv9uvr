@@ -28,7 +28,7 @@
 
 ---
 
-## 👋 About
+## About
 
 - 가천대학교 **스마트보안전공** · 화이트햇스쿨(WHS) 수료
 - 보안 동아리 **Pay1oad** (2025.03 \~) · Career Level 3
@@ -36,7 +36,7 @@
 
 ---
 
-## 🏆 Highlights
+## Highlights
 
 | | |
 |---|---|
@@ -46,7 +46,7 @@
 
 ---
 
-## 📂 Projects
+## Projects
 
 | 프로젝트 | 한 줄 소개 | 역할 | 스택 |
 |---|---|---|---|
@@ -57,7 +57,7 @@
 
 ---
 
-## 🛠️ Currently
+## Currently
 
 - 🔍 KISA 신규 취약점 신고포상제도 — 오픈소스 CMS 취약점 헌팅 중
 - 📱 AOSP 1-Day Pipeline 마무리 (발표 2026.12.17)
