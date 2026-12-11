@@ -10,16 +10,14 @@
 <img src="https://img.shields.io/badge/Pay1oad-CL3-0A9EDC?style=flat-square" alt="보안 동아리 Pay1oad CL3">
 </p>
 
+<a href="https://skillicons.dev"><img src="https://skillicons.dev/icons?i=py,java,docker,androidstudio,linux,git,github" alt="Python, Java, Docker, Android Studio, Linux, Git, GitHub"></a>
+
 <p>
-<img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python">
-<img src="https://img.shields.io/badge/Java-1F2937?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java">
-<img src="https://img.shields.io/badge/IDA-4B4B4B?style=for-the-badge" alt="IDA">
-<img src="https://img.shields.io/badge/Frida-EF6456?style=for-the-badge" alt="Frida">
-<img src="https://img.shields.io/badge/YARA-00599C?style=for-the-badge" alt="YARA">
-<img src="https://img.shields.io/badge/CodeQL-2F4F4F?style=for-the-badge&logo=github&logoColor=white" alt="CodeQL">
-<img src="https://img.shields.io/badge/Tree--sitter-1F2937?style=for-the-badge" alt="Tree-sitter">
-<img src="https://img.shields.io/badge/AOSP-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="AOSP">
-<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker">
+<img src="https://img.shields.io/badge/IDA-4B4B4B?style=flat-square" alt="IDA">
+<img src="https://img.shields.io/badge/Frida-EF6456?style=flat-square" alt="Frida">
+<img src="https://img.shields.io/badge/YARA-00599C?style=flat-square" alt="YARA">
+<img src="https://img.shields.io/badge/CodeQL-2F4F4F?style=flat-square&logo=github&logoColor=white" alt="CodeQL">
+<img src="https://img.shields.io/badge/Tree--sitter-1F2937?style=flat-square" alt="Tree-sitter">
 </p>
 
 **"왜 그렇게 판단했는지"까지 남기는 보안 분석을 합니다.**
@@ -28,7 +26,7 @@
 
 ---
 
-## About
+## 👋 About
 
 - 가천대학교 **스마트보안전공** · 화이트햇스쿨(WHS) 수료
 - 보안 동아리 **Pay1oad** (2025.03 \~) · Career Level 3
@@ -36,7 +34,7 @@
 
 ---
 
-## Highlights
+## 🏆 Highlights
 
 | | |
 |---|---|
@@ -46,7 +44,7 @@
 
 ---
 
-## Projects
+## 📂 Projects
 
 | 프로젝트 | 한 줄 소개 | 역할 | 스택 |
 |---|---|---|---|
@@ -57,16 +55,16 @@
 
 ---
 
-## Currently
+## 🛠️ Currently
 
-- 🔍 KISA 신규 취약점 신고포상제도 - 오픈소스 CMS 취약점 헌팅 중
+- 🔍 KISA 신규 취약점 신고포상제도 — 오픈소스 CMS 취약점 헌팅 중
 - 📱 AOSP 1-Day Pipeline 마무리 (발표 2026.12.17)
 
 ---
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/nayeon-kim-174876394/)
+<a href="https://www.linkedin.com/in/nayeon-kim-174876394/"><img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" width="40"></a>
 
 </div>
 
