@@ -43,7 +43,6 @@
 | 🦠 **C2 도메인 신고 수용** | XLoader(FormBook) 8.x 실샘플 분석으로 찾은 실제 C2 도메인을 신고, 수용·공개됨 |
 | 🎤 **동아리 최우수 프로젝트** | 악성코드 분석 프로젝트로 선정, 중간 세미나 강연 (2026.12) |
 | 🤖 **AOSP 1-Day 변종 탐지** | 패치 규칙으로 Android 17 QPR2 스캔 → 확인된 후보 1건, 검토 위치 95.8% 감소 |
-| 🚩 **CTF 5등** | Pay1oad 동아리 CTF |
 
 ---
 
@@ -54,8 +53,7 @@
 | [**c2-idang**](https://github.com/zv9uvr/c2-idang) | XLoader 8.x 언패킹 · 64개 decoy 도메인 속 실제 C2 복원 · IOC/YARA | 개인 | IDA · Frida · YARA |
 | [**aosp-1day-pipeline**](https://github.com/meonjalgwi/aosp-1day-pipeline) | 보안 패치 한 건으로 AOSP 전체에 남은 같은 결함 찾기 | 분석·탐지·평가 담당 | Java · Tree-sitter · AVD |
 | [**SASTsimi**](https://github.com/SASTsimi/sastsimi) | 정적 신호 + AI 리뷰 + Docker PoC 로 Python 저장소 보안 분석 | 정적분석·컨텍스트 | Python · CodeQL · LLM |
-| [**PoisonTrap**](https://github.com/zv9uvr/PoisonTrap) | RAG 지식베이스 포이즈닝 공격 실증 + 임베딩 기반 이상탐지 방어 | 팀 (2인) | Python · Qwen3-Embedding |
-| [**adaff-bola-detector**](https://github.com/zv9uvr/adaff-bola-detector) | API BOLA(객체 수준 권한 우회) 탐지 | 개인 | Python |
+| [**adaff-bola-detector**](https://github.com/zv9uvr/adaff-bola-detector) | API BOLA(객체 수준 권한 우회) 탐지 | 전공 프로젝트 | Python |
 
 ---
 
