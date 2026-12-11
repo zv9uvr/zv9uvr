@@ -24,27 +24,21 @@
 
 </div>
 
----
-
-## 👋 About
+### About
 
 - 가천대학교 **스마트보안전공** · 화이트햇스쿨(WHS) 수료
 - 보안 동아리 **Pay1oad** (2025.03 \~) · Career Level 3
 - 관심 분야: **리버싱 · 악성코드 분석 · 취약점 분석 · AI 보안**
 
----
-
-## 🏆 Highlights
+### Highlights
 
 | | |
 |---|---|
-| 🦠 **C2 도메인 신고 수용** | XLoader(FormBook) 8.x 실샘플 분석으로 찾은 실제 C2 도메인을 신고, 수용·공개됨 |
-| 🎤 **동아리 최우수 프로젝트** | 악성코드 분석 프로젝트로 선정, 중간 세미나 강연 (2026.12) |
-| 🤖 **AOSP 1-Day 변종 탐지** | 패치 규칙으로 Android 17 QPR2 스캔 → 확인된 후보 1건, 검토 위치 95.8% 감소 |
+| **C2 도메인 신고 수용** | XLoader(FormBook) 8.x 실샘플 분석으로 찾은 실제 C2 도메인을 신고, 수용·공개됨 |
+| **동아리 최우수 프로젝트** | 악성코드 분석 프로젝트로 선정, 중간 세미나 강연 (2026.12) |
+| **AOSP 1-Day 변종 탐지** | 패치 규칙으로 Android 17 QPR2 스캔 → 확인된 후보 1건, 검토 위치 95.8% 감소 |
 
----
-
-## 📂 Projects
+### Projects
 
 | 프로젝트 | 한 줄 소개 | 역할 | 스택 |
 |---|---|---|---|
@@ -53,14 +47,10 @@
 | [**SASTsimi**](https://github.com/SASTsimi/sastsimi) | 정적 신호 + AI 리뷰 + Docker PoC 로 Python 저장소 보안 분석 | 정적분석·컨텍스트 | Python · CodeQL · LLM |
 | [**adaff-bola-detector**](https://github.com/zv9uvr/adaff-bola-detector) | API BOLA(객체 수준 권한 우회) 탐지 | 전공 프로젝트 | Python |
 
----
+### Currently
 
-## 🛠️ Currently
-
-- 🔍 KISA 신규 취약점 신고포상제도 — 오픈소스 CMS 취약점 헌팅 중
-- 📱 AOSP 1-Day Pipeline 마무리 (발표 2026.12.17)
-
----
+- KISA 신규 취약점 신고포상제도 - 오픈소스 CMS 취약점 헌팅 중
+- AOSP 1-Day Pipeline 마무리 (발표 2026.12.17)
 
 <div align="center">
 
