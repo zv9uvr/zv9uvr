@@ -32,11 +32,12 @@
 
 ### Highlights
 
-| | |
+| Achievement | Details |
 |---|---|
-| **C2 도메인 신고 수용** | XLoader(FormBook) 8.x 실샘플 분석으로 찾은 실제 C2 도메인을 신고, 수용·공개됨 |
-| **동아리 최우수 프로젝트** | 악성코드 분석 프로젝트로 선정, 종강 세미나 강연 (2026.12) |
-| **AOSP 1-Day 변종 탐지** | 패치 규칙으로 Android 17 QPR2 스캔 → 확인된 후보 1건, 검토 위치 95.8% 감소 |
+| AOSP 프로젝트 최우수상 | AOSP 1-Day Pipeline 프로젝트 최우수상 수상 (2026.12) |
+| AOSP 1-Day 변종 탐지 | Android 17 QPR2 대상 패치 기반 탐지 수행, 확인된 후보 1건 및 검토 위치 95.8% 감소 |
+| C2 도메인 신고 수용 | XLoader(FormBook) 8.x 실샘플 분석으로 실제 C2 도메인을 복원하고 신고, 수용·공개됨 |
+| 동아리 최우수 프로젝트 | 악성코드 분석 프로젝트 선정 및 종강 세미나 강연 (2026.12) |
 
 ### Projects
 
@@ -49,8 +50,8 @@
 
 ### Currently
 
-- KISA 신규 취약점 신고포상제도 - 오픈소스 CMS 취약점 헌팅 중
-- AOSP 1-Day Pipeline 마무리 (발표 2026.12.17)
+- KISA 신규 취약점 신고포상제도 - 오픈소스 CMS 취약점 헌팅
+- Reverse Engineering · Malware Analysis · Vulnerability Research
 
 <div align="center">
 
