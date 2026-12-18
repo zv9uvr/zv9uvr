@@ -50,8 +50,9 @@
 
 ### Currently
 
-- KISA 신규 취약점 신고포상제도 - 오픈소스 CMS 취약점 헌팅
-- Reverse Engineering · Malware Analysis · Vulnerability Research
+- Researching Android security through AOSP vulnerability analysis
+- Preparing a research paper based on an award-winning AOSP project
+- Exploring ideas for a graduation project
 
 <div align="center">
 
