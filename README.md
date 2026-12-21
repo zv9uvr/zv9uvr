@@ -34,8 +34,7 @@
 
 | Achievement | Details |
 |---|---|
-| AOSP 프로젝트 최우수상 | AOSP 1-Day Pipeline 프로젝트 최우수상 수상 (2026.12) |
-| AOSP 1-Day 변종 탐지 | Android 17 QPR2 대상 패치 기반 탐지 수행, 확인된 후보 1건 및 검토 위치 95.8% 감소 |
+| AOSP 1-Day Pipeline 최우수상 | 패치 기반 탐지로 Android 17 QPR2 스캔, 확인된 후보 1건 및 검토 위치 95.8% 감소 (2026.12) |
 | C2 도메인 신고 수용 | XLoader(FormBook) 8.x 실샘플 분석으로 실제 C2 도메인을 복원하고 신고, 수용·공개됨 |
 | 동아리 최우수 프로젝트 | 악성코드 분석 프로젝트 선정 및 종강 세미나 강연 (2026.12) |
 
@@ -50,9 +49,9 @@
 
 ### Currently
 
-- Researching Android security through AOSP vulnerability analysis
-- Preparing a research paper based on an award-winning AOSP project
-- Exploring ideas for a graduation project
+- AOSP 취약점 분석으로 Android 보안 연구 중
+- AOSP 최우수상 프로젝트를 바탕으로 논문 준비 중
+- 졸업 프로젝트 아이디어 구상 중
 
 <div align="center">
 
